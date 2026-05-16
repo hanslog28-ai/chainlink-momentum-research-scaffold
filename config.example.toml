@@ -1,0 +1,21 @@
+[data]
+provider = "mock"
+symbol = "BTC/USD"
+max_ticks = 300
+tick_interval_ms = 50
+
+[chainlink]
+feed_id = ""
+endpoint = ""
+api_key_env = "CHAINLINK_DATA_STREAMS_API_KEY"
+
+[prediction_market]
+provider = "mock"
+market = "btc-5m-binary"
+
+[research]
+output_path = "runs/demo_signal_effects.jsonl"
+lookback_ms = 1000
+example_min_move_bps = 4.0
+post_signal_horizons_ms = [100, 250, 500, 1000, 2000, 3000]
+
